@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+
+}
+
+body {
+    background-color: #060916;
+    color: #fafafa;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo {
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 2000;
+    text-align: center;
+}
+
+span {
+    color: #b21ff7;
+    font-size: 30px;
+    font-weight: 1000;
+}
+
+.subtitulo {
+    color: gray;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.caixa-de-perguntas {
+    width: 620px;
+    background: #141419;
+    border-radius: 16px;
+    padding: 12px;
+    margin-top: 20px;
+    display: flex;
+}
+
+textarea {
+    width: 80%;
+    resize: none;
+    background-color: transparent;
+    outline: none;
+    padding: 10px;
+    color: #fafafa;
+    font-size: 15px;
+    border: none;
+}
+
+button {
+    width: 20%;
+    padding: 10px 24px;
+    color: #fafafa;
+    background: #7c3aed;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.caixa-resultado {
+    width: 1400px;
+    display: flex;
+    padding: 20px;
+    margin-top: 40px;
+    background: #111114;
+    border-radius: 12px;
+    border: 1px solid #27272a;
+    gap: 20px;
+
+
+}
+
+.bloco-codigo {
+    width: 30%;
+    background: #0c0c0f;
+    padding: 20px;
+    font-size: 12px;
+    color: #22c55e;
+    white-space: pre-wrap;
+    overflow: auto;
+    height: 600px;
+    border-radius: 12px;
+    border: 1px solid #27272a;
+
+}
+
+.bloco-site {
+    width: 70%;
+    height: 600px;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    background-color: #1e1e1e;
+
+}
